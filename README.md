@@ -1,20 +1,20 @@
 Auth0 IAM Admin Lab
-This project demonstrates core Identity and Access Management (IAM) administration tasks using Auth0. It simulates real IT Support and SaaS Support workflows, including user lifecycle management, role-based access control (RBAC), MFA configuration, and application setup. All tasks were completed in a cloud identity platform environment and documented with screenshots.
+This project demonstrates practical Identity and Access Management (IAM) administration using Auth0. It mirrors the type of work carried out in IT Support, SaaS Support, and early‑career Security roles, focusing on user lifecycle management, role based access control (RBAC), multi‑factor authentication (MFA), and application configuration. All tasks were completed in a cloud identity environment and documented with screenshots for clarity and evidence.
+Why I Built This Project
+I created this project to strengthen my hands on understanding of IAM concepts and to demonstrate that I can confidently manage users, roles, authentication settings, and applications within a modern identity platform. The work reflects real world tasks performed in IT Support and Security Operations, and showcases my ability to document technical processes clearly and professionally.
 
-Project Objectives
-Create and manage users
+Objectives
+Create and manage user accounts
 
-Create and assign roles
+Build and assign RBAC roles
 
-Configure Multi‑Factor Authentication (MFA)
+Configure MFA to strengthen authentication
 
-Register an internal application
+Register and configure an internal application
 
 Review user metadata and access
 
-Demonstrate IAM administration through screenshots
-
-Produce clear documentation suitable for IT Support portfolios
+Demonstrate clear, structured documentation suitable for a professional portfolio
 
 User Creation
 Three users were created to represent different departments within a fictional organisation. Each user was created using the Username‑Password‑Authentication connection.
@@ -31,17 +31,11 @@ screenshots/create-user-tina.png
 <img width="957" height="684" alt="Screenshot 2026-03-02 133650" src="https://github.com/user-attachments/assets/48c647f0-6789-48d7-8791-b17a098861dd" />
 
 User List and Admin Actions
-The user list provides visibility into user accounts, login history, and available administrative actions such as password resets, email verification, blocking, and deletion.
+The user list provides visibility into account status, login history, and available administrative controls such as password resets, email verification, blocking, and deletion. This reflects the day‑to‑day operational tasks of an IT Support or IAM administrator.
 
-Screenshot to insert here:
 
-screenshots/user-list-actions.png
-
-markdown
-![User management actions](screenshots/user-list-actions.png)
 Role Management
-Roles were created to group users by department and enforce role‑based access control (RBAC). Each role includes a clear description to define its purpose.
-
+Roles were created to group users by department and enforce RBAC. Each role includes a clear description to define its purpose and intended access.
 Roles created:
 
 HR_Staff — Access to HR‑related applications
@@ -61,7 +55,7 @@ screenshots/create-role-hr.png
 
 
 Assigning Roles to Users
-Each user was assigned to the appropriate role using the Roles tab within their profile. This demonstrates how RBAC is applied in Auth0.
+Roles were assigned to users through the Roles tab within each user profile. This demonstrates how RBAC is applied to control access across applications and services.
 
 Screenshots to insert here:
 
@@ -76,9 +70,7 @@ screenshots/assign-role-it.png
 
 
 Multi‑Factor Authentication (MFA)
-MFA was configured to strengthen account security. The One‑Time Password (OTP) factor was enabled, allowing authentication via apps such as Google Authenticator.
-
-Other factors remain disabled due to Auth0 free‑tier limitations.
+MFA was configured to improve account security. The One Time Password (OTP) factor was enabled, allowing users to authenticate using an app such as Google Authenticator. Other factors remain disabled due to Auth0 free tier limitations, but the configuration process is still demonstrated.
 
 Screenshots to insert here:
 
@@ -91,14 +83,11 @@ markdown
 ![MFA options](screenshots/mfa-options.png)
 ![MFA OTP enabled](screenshots/mfa-otp-enabled.png)
 Application Setup
-An internal application named Internal Tool Portal was created using the Regular Web Application template. This simulates a company internal system that users would authenticate into.
+An internal application named Internal Tool Portal was created using the Regular Web Application template. This simulates a typical internal system that staff would authenticate into.
 
 Screenshot to insert here:
 
 screenshots/app-internal-tools.png
-
-markdown
-![Internal Tool Portal settings](screenshots/app-internal-tools.png)
 <img width="610" height="367" alt="Screenshot 2026-03-02 144353" src="https://github.com/user-attachments/assets/48c75d6c-a6f6-4734-a307-795bad4f487d" />
 
 
@@ -117,40 +106,47 @@ Browser and device information
 
 Passkey status
 
-Screenshots to insert here:
+Authorised Applications
+The Authorised Applications tab shows which applications a user has granted access to. In this project, no applications appear due to free tier limitations, but the screenshot demonstrates where access visibility is managed.
 
-screenshots/user-details-1.png
-
-screenshots/user-details-2.png
-
-screenshots/user-details-3.png
-
-markdown
-![User details 1](screenshots/user-details-1.png)
-![User details 2](screenshots/user-details-2.png)
-![User details 3](screenshots/user-details-3.png)
-Authorized Applications
-The Authorized Applications tab shows which applications a user has granted access to. In this project, no applications appear due to Auth0 free‑tier limitations, but the screenshot demonstrates where access visibility is managed.
-
-Screenshot to insert here:
-
-screenshots/user-authorized-apps.png
-
-markdown
-![Authorized applications](screenshots/user-authorized-apps.png)
-Summary
-This project demonstrates:
+This project demonstrates a practical understanding of:
 
 User lifecycle management
 
-Role‑based access control
+Role based access control
 
 MFA configuration
 
-Application registration
+Application registration and configuration
 
 IAM console navigation
 
-Documentation and evidence‑driven workflow
+Evidence driven documentation
 
-It provides a realistic example of the identity administration tasks performed in IT Support, SaaS Support, and Security Operations roles.
+What I Learned
+Completing this project helped me develop:
+
+A stronger understanding of how identity platforms structure users, roles, and applications
+
+Confidence navigating IAM dashboards and interpreting user metadata
+
+Awareness of how MFA and RBAC contribute to organisational security
+
+The ability to document technical processes clearly for colleagues or stakeholders
+
+It also reinforced the importance of least privilege access and secure authentication flows.
+Next Steps
+To extend this project further, I plan to:
+
+Add an API and assign permissions to roles
+
+Implement a simple front‑end login flow using Auth0’s Universal Login
+
+Explore automation using Auth0 Management API
+
+Compare Auth0 IAM workflows with Azure AD / Entra ID
+
+These additions will deepen my understanding of identity systems and prepare me for more advanced IAM responsibilities.
+
+Summary
+This project reflects the type of structured, evidence‑driven work expected in IT Support, SaaS Support, and entry‑level Security roles. It demonstrates not only technical ability, but also clear communication, attention to detail, and a professional approach to documentation.
